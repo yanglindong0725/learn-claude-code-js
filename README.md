@@ -68,11 +68,13 @@ curl https://code.newcli.com/claude/aws/v1/messages \
 create src/.env
 
 ```
-ANTHROPIC_BASE_URL=https://code.newcli.com/claude/aws/v1
-ANTHROPIC_API_KEY=your key
-MODEL_ID=claude-sonnet-4-6
-ANTHROPIC_API_VERSION=2023-06-01
+ANTHROPIC_BASE_URL=https://api.xiaomimimo.com/anthropic/v1
+ANTHROPIC_API_KEY=your_mimo_api_key
+API_KEY_HEADER=api-key
+MODEL_ID=mimo-v2-omni
 ```
+
+上面这组配置对应 Xiaomi MiMo 官方的 Anthropic 兼容接口。`MiMo-V2-Omni` 的模型 ID 是 `mimo-v2-omni`，鉴权头是 `api-key`。
 
 ## run
 
